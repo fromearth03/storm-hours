@@ -1,5 +1,7 @@
 # storm-hours
 
+![Measured and forecast Dst index during the May 2024 storm](pictures/cover.webp)
+
 How strong will the geomagnetic storm be in the next 1 to 6 hours?
 
 Solar storms disturb power grids, GPS and satellites. Their strength is measured by the Dst index: near 0 nT on a quiet day, below -50 nT in a storm, about -400 nT in the May 2024 storm. This project forecasts Dst from the solar wind measured upstream of Earth, and compares machine learning with a physics formula and with the simplest possible guess.
